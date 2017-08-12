@@ -1,4 +1,4 @@
-KCG - KING CARD GAME IA
+# KCG - KING CARD GAME IA
 
 El objetivo de este proyecto es el desarrollo de una IA que pueda jugar a King, un juego de cartas francesas tradicional en la familia Torres-Ternero.
 
